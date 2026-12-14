@@ -1,12 +1,19 @@
-### Hi, I'm Boldesco Roland 👋
+### Hi, I'm Roland 👋
 
-Second-year Computer Science student at the University of Bucharest (Faculty of Mathematics and Computer Science).
+I'm a Java developer at Soft31, working with Java and Spring Boot, and a Computer Science student at the University of Bucharest (Faculty of Mathematics and Informatics).
 
-- 🎓 Coursework in algorithms, computer architecture, databases, networking and formal languages
-- 🛠️ Comfortable across the stack: C++, Python, SQL, JavaScript/Node.js, x86 assembly
-- 🌱 Currently exploring applied AI (LLM-based tooling) alongside my coursework
-- 📫 Reach me through GitHub or the contact details on my profile
+I also practise agentic engineering: I build the rules, skills and checks that let AI coding agents plan, implement, verify and ship changes, while I keep the design decisions and the review.
 
-**🟢 Open to internships and junior software engineering roles.**
+#### Projects
 
-My pinned repositories are a sample of coursework and personal projects; most of my other work is kept private while I decide what to showcase. Feel free to get in touch if you'd like to see more.
+- [Transplant Allocation System](https://github.com/roland-b19/transplant-allocation-system): matches donor organs to waitlisted patients. Java 17, Javalin, JDBC, SQLite, JUnit 5.
+- [Life Tracker](https://github.com/roland-b19/life-tracker): a personal full-stack app in daily use, with more than 1,600 automated tests. TypeScript, Next.js, PostgreSQL, Docker.
+- [Hospital Management Database](https://github.com/roland-b19/hospital-management-database): a relational design carried over to NoSQL. Oracle SQL, MongoDB.
+
+#### Tools
+
+- **Java backend:** Java, Spring Boot, Maven, JDBC, REST APIs
+- **Data:** PostgreSQL, Oracle SQL, SQLite, MongoDB
+- **Testing:** JUnit 5, pytest, Vitest, Playwright
+- **Delivery:** Git, Bitbucket, GitHub Actions, CI/CD, Docker
+- **Also:** Python, TypeScript, C++
